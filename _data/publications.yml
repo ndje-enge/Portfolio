@@ -1,0 +1,16 @@
+# Publications scientifiques et rapports
+publications:
+  - title: "Méthodes de NLP pour l'automatisation du reporting LCB-FT"
+    description: "Papier scientifique sur l'application des techniques de Natural Language Processing pour l'automatisation du reporting de lutte contre le blanchiment de capitaux et le financement du terrorisme à la Banque de France."
+    authors: ["Enge NOUADJE FOTSO"]
+    institution: "Banque de France"
+    date: "2025"
+    type: "Thèse de fin d'étude"
+    category: "Natural Language Processing"
+    pdf: "assets/pdfs/Papier Scientifique Stage de fin d'étude BDF.pdf"
+    abstract: "Ce papier scientifique présente une étude approfondie des méthodes de Natural Language Processing appliquées à l'automatisation du reporting LCB-FT."
+    keywords: ["NLP", "LCB-FT", "Deep Learning", "BERT", "Mistral", "RAG", "OpenAI API", "FAISS", "Django"]
+    
+    status: "completed"
+    featured: true
+

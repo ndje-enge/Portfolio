@@ -1,0 +1,101 @@
+# Featured projects
+featured:
+  - title: "Détection de violence en vidéo"
+    subtitle: "Computer Vision en temps réel sur vidéos de surveillance"
+    description: "Système de Computer Vision en temps réel pour la détection de violence dans les vidéos de surveillance. Utilisation d'OpenCV avec optical flow de Farneback et modèles de Machine Learning."
+    image: "img/projects/violence-detection.jpg"
+    tools: ["OpenCV", "PyTorch", "Computer Vision", "ML"]
+    links:
+      - name: "GitHub"
+        url: "https://github.com/ndje-enge/Violence-Detection-Project"
+        icon: "fab fa-github"
+    category: "Computer Vision"
+    status: "completed"
+    date: "2024-01-15"
+
+  - title: "Prévision de ventes (Olist)"
+    subtitle: "Modèles statistiques pour prévoir la demande de produits"
+    description: "Modèles statistiques (ARIMA, Auto-ARIMA) pour prévoir la demande de produits. Analyse de séries temporelles et optimisation des prévisions commerciales."
+    image: "img/projects/sales-forecasting.jpg"
+    tools: ["Python", "pandas", "statsmodels", "ARIMA"]
+    links:
+      - name: "GitHub"
+        url: "https://github.com/ndje-enge/Demand-forcasting"
+        icon: "fab fa-github"
+    category: "Time Series"
+    status: "completed"
+    date: "2024-01-10"
+
+  - title: "Détection de déchets plastiques"
+    subtitle: "YOLO + CLIP pour la détection de déchets plastiques dans l'océan"
+    description: "YOLO + CLIP pour la détection de déchets plastiques dans l'océan sur images surface/sous-marine. Dataset de ~8k images avec une précision de 81%."
+    image: "img/projects/marine-pollution.jpg"
+    tools: ["YOLOv5", "OpenCV", "CLIP", "Computer Vision"]
+    links:
+      - name: "Publication"
+        url: "https://github.com/ndje-enge/Plastic-Waste-Detection"
+        icon: "fas fa-external-link-alt"
+    category: "Computer Vision"
+    status: "completed"
+    date: "2024-01-05"
+
+  - title: "Projet de Business Intelligence"
+    subtitle: "Application Power BI de Business Intelligence (BI) développée dans le cadre d'un cours de Gestion avancée de bases de données"
+    description: "Ce projet est une application Power BI de Business Intelligence (BI) développée dans le cadre d'un cours de Gestion avancée de bases de données. Elle analyse les données relatives aux commandes, aux fournisseurs et aux produits afin de fournir des informations stratégiques sur la performance de l'entreprise."
+    image: "img/projects/business-intelligence.jpg"
+    tools: ["SQL Queries", "BDD SQL", "PowerBI", "Business Intelligence"]
+    links:
+      - name: "GitHub"
+        url: "https://github.com/ndje-enge/Business-Intelligence-Project"
+        icon: "fab fa-github"
+    category: "Business Intelligence"
+    status: "completed"
+    date: "2023-12-20"
+
+  - title: "Reconnaissance d'entités nommées (NER)"
+    subtitle: "Collaboration avec le CNAM : NER dans des textes historiques"
+    description: "Projet en collaboration avec le CNAM : exploration de la NER dans des textes historiques pour faciliter leur interprétation par des historiens."
+    image: "img/projects/ner-project.jpg"
+    tools: ["spaCy", "HuggingFace CamemBERT", "BeautifulSoup", "Transformers"]
+    links:
+      - name: "GitHub"
+        url: "https://github.com/ndje-enge/Named-entity-recognition-Project"
+        icon: "fab fa-github"
+    category: "NLP"
+    status: "completed"
+    date: "2023-12-15"
+
+  - title: "Multi Agent pour l'assistance scolaire"
+    subtitle: "Un assistant intelligent pour les collégiens utilisant une architecture multi-agents avec Google Vertex AI"
+    description: "Assistant Scolaire Multi-Agent est un assistant pédagogique intelligent conçu pour les élèves du collège. Il utilise une architecture multi-agents où 5 agents spécialisés collaborent pour fournir une assistance complète et personnalisée."
+    image: "img/projects/multi-agent-deployment.jpg"
+    tools: ["Python", "Terraform", "GCP", "Vertex AI"]
+    links:
+      - name: "GitHub"
+        url: "https://github.com/ndje-enge/Multi-Agent-for-academical-assistance"
+        icon: "fab fa-github"
+    category: "GenAI"
+    status: "completed"
+    date: "2025-10-02"
+
+# Project categories
+categories:
+  - name: "Computer Vision"
+    icon: "fas fa-eye"
+    color: "#3B82F6"
+  - name: "Machine Learning"
+    icon: "fas fa-brain"
+    color: "#10B981"
+  - name: "NLP"
+    icon: "fas fa-language"
+    color: "#F59E0B"
+  - name: "Time Series"
+    icon: "fas fa-chart-line"
+    color: "#8B5CF6"
+  - name: "GenAI"
+    icon: "fas fa-cogs"
+    color: "#EF4444"
+  - name: "Web Development"
+    icon: "fas fa-code"
+    color: "#06B6D4"
+
